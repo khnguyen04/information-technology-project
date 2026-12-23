@@ -1,0 +1,276 @@
+^Epoch\s*\d+\/\d+:\s*100%\|.*loss=.*$
+
+[VAE Epoch 1] Avg Loss: 0.094137
+[VAE Epoch 2] Avg Loss: 0.074723
+[VAE Epoch 3] Avg Loss: 0.063371
+[VAE Epoch 4] Avg Loss: 0.058584
+[VAE Epoch 5] Avg Loss: 0.054699
+[VAE Epoch 6] Avg Loss: 0.051756
+[VAE Epoch 7] Avg Loss: 0.049716
+[VAE Epoch 8] Avg Loss: 0.047708
+[VAE Epoch 9] Avg Loss: 0.045833
+[VAE Epoch 10] Avg Loss: 0.044428
+[VAE Epoch 11] Avg Loss: 0.043051
+[VAE Epoch 12] Avg Loss: 0.041876
+[VAE Epoch 13] Avg Loss: 0.040828
+[VAE Epoch 14] Avg Loss: 0.039827
+[VAE Epoch 15] Avg Loss: 0.039141
+[VAE Epoch 16] Avg Loss: 0.038516
+[VAE Epoch 17] Avg Loss: 0.037602
+[VAE Epoch 18] Avg Loss: 0.036852
+[VAE Epoch 19] Avg Loss: 0.036300
+[VAE Epoch 20] Avg Loss: 0.035768
+
+[INFO] 8837 cặp ảnh có trong CSV
+[Epoch 1/50] Avg Loss: 0.726833
+[Epoch 2/50] Avg Loss: 0.481119
+[Epoch 3/50] Avg Loss: 0.409605
+[Epoch 4/50] Avg Loss: 0.374640
+[Epoch 5/50] Avg Loss: 0.345100
+[Epoch 6/50] Avg Loss: 0.330334
+[Epoch 7/50] Avg Loss: 0.314130
+[Epoch 8/50] Avg Loss: 0.307390
+[Epoch 9/50] Avg Loss: 0.300717
+[Epoch 10/50] Avg Loss: 0.293811
+[Epoch 11/50] Avg Loss: 0.282270
+[Epoch 12/50] Avg Loss: 0.279275
+[Epoch 13/50] Avg Loss: 0.272645
+[Epoch 14/50] Avg Loss: 0.271117
+[Epoch 15/50] Avg Loss: 0.263583
+[Epoch 16/50] Avg Loss: 0.264314
+[Epoch 17/50] Avg Loss: 0.254958
+[Epoch 18/50] Avg Loss: 0.254481
+[Epoch 19/50] Avg Loss: 0.259401
+[Epoch 20/50] Avg Loss: 0.245165
+[Epoch 21/50] Avg Loss: 0.246971
+[Epoch 22/50] Avg Loss: 0.239353
+[Epoch 23/50] Avg Loss: 0.241352
+[Epoch 24/50] Avg Loss: 0.234223
+[Epoch 25/50] Avg Loss: 0.230251
+[Epoch 26/50] Avg Loss: 0.227402
+[Epoch 27/50] Avg Loss: 0.224218
+[Epoch 28/50] Avg Loss: 0.224643
+[Epoch 29/50] Avg Loss: 0.220979
+[Epoch 30/50] Avg Loss: 0.212470
+[Epoch 31/50] Avg Loss: 0.222223
+[Epoch 32/50] Avg Loss: 0.215069
+[Epoch 33/50] Avg Loss: 0.214451
+[Epoch 34/50] Avg Loss: 0.214387
+[Epoch 35/50] Avg Loss: 0.210424
+[Epoch 36/50] Avg Loss: 0.206999
+[Epoch 37/50] Avg Loss: 0.212724
+[Epoch 38/50] Avg Loss: 0.208753
+[Epoch 39/50] Avg Loss: 0.204928
+[Epoch 40/50] Avg Loss: 0.205686
+[Epoch 41/50] Avg Loss: 0.207318
+[Epoch 42/50] Avg Loss: 0.204477
+[Epoch 43/50] Avg Loss: 0.199558
+[Epoch 44/50] Avg Loss: 0.193999
+[Epoch 45/50] Avg Loss: 0.195653
+[Epoch 46/50] Avg Loss: 0.202475
+[Epoch 47/50] Avg Loss: 0.197085
+[Epoch 48/50] Avg Loss: 0.201319
+[Epoch 49/50] Avg Loss: 0.197817
+[Epoch 50/50] Avg Loss: 0.197241
+
+[Epoch 51/60] Avg Loss: 0.191321
+[Epoch 52/60] Avg Loss: 0.195162
+[Epoch 53/60] Avg Loss: 0.190055
+[Epoch 54/60] Avg Loss: 0.190103
+[Epoch 55/60] Avg Loss: 0.192274
+[Epoch 56/60] Avg Loss: 0.190413
+[Epoch 57/60] Avg Loss: 0.187436
+[Epoch 58/60] Avg Loss: 0.185665
+[Epoch 59/60] Avg Loss: 0.189305
+[Epoch 60/60] Avg Loss: 0.185368
+
+
+[Epoch 1/50] Avg Loss: 0.726797, LR: 1.00e-04
+[Epoch 2/50] Avg Loss: 0.476160, LR: 1.00e-04
+[Epoch 3/50] Avg Loss: 0.407683, LR: 1.00e-04
+[Epoch 4/50] Avg Loss: 0.371583, LR: 1.00e-04
+[Epoch 5/50] Avg Loss: 0.343510, LR: 1.00e-04
+[Epoch 6/50] Avg Loss: 0.326405, LR: 1.00e-04
+[Epoch 7/50] Avg Loss: 0.316233, LR: 1.00e-04
+[Epoch 8/50] Avg Loss: 0.306341, LR: 1.00e-04
+[Epoch 9/50] Avg Loss: 0.300238, LR: 1.00e-04
+[Epoch 10/50] Avg Loss: 0.297788, LR: 1.00e-04
+[Epoch 11/50] Avg Loss: 0.288317, LR: 1.00e-04
+[Epoch 12/50] Avg Loss: 0.282286, LR: 1.00e-04
+[Epoch 13/50] Avg Loss: 0.273807, LR: 1.00e-04
+[Epoch 14/50] Avg Loss: 0.271543, LR: 1.00e-04
+[Epoch 15/50] Avg Loss: 0.264413, LR: 1.00e-04
+[Epoch 16/50] Avg Loss: 0.264470, LR: 1.00e-04
+[Epoch 17/50] Avg Loss: 0.260738, LR: 1.00e-04
+[Epoch 18/50] Avg Loss: 0.253771, LR: 1.00e-04
+[Epoch 19/50] Avg Loss: 0.250701, LR: 1.00e-04
+[Epoch 20/50] Avg Loss: 0.246556, LR: 1.00e-04
+[Epoch 21/50] Avg Loss: 0.247257, LR: 1.00e-04
+[Epoch 22/50] Avg Loss: 0.241502, LR: 1.00e-04
+[Epoch 23/50] Avg Loss: 0.238299, LR: 1.00e-04
+[Epoch 24/50] Avg Loss: 0.235624, LR: 1.00e-04
+[Epoch 25/50] Avg Loss: 0.237398, LR: 1.00e-04
+[Epoch 26/50] Avg Loss: 0.232472, LR: 1.00e-04
+[Epoch 27/50] Avg Loss: 0.226399, LR: 1.00e-04
+[Epoch 28/50] Avg Loss: 0.231375, LR: 1.00e-04
+[Epoch 29/50] Avg Loss: 0.226569, LR: 1.00e-04
+[Epoch 30/50] Avg Loss: 0.225894, LR: 1.00e-04
+[Epoch 31/50] Avg Loss: 0.220778, LR: 1.00e-04
+[Epoch 32/50] Avg Loss: 0.217623, LR: 1.00e-04
+[Epoch 33/50] Avg Loss: 0.225352, LR: 1.00e-04
+[Epoch 34/50] Avg Loss: 0.216653, LR: 1.00e-04
+[Epoch 35/50] Avg Loss: 0.217874, LR: 1.00e-04
+[Epoch 36/50] Avg Loss: 0.211302, LR: 1.00e-04
+[Epoch 37/50] Avg Loss: 0.217619, LR: 1.00e-04
+[Epoch 38/50] Avg Loss: 0.215248, LR: 1.00e-04
+[Epoch 39/50] Avg Loss: 0.209814, LR: 1.00e-04
+[Epoch 40/50] Avg Loss: 0.206891, LR: 1.00e-04
+[Epoch 41/50] Avg Loss: 0.210952, LR: 1.00e-04
+[Epoch 42/50] Avg Loss: 0.210005, LR: 1.00e-04
+[Epoch 43/50] Avg Loss: 0.206623, LR: 1.00e-04
+[Epoch 44/50] Avg Loss: 0.207288, LR: 1.00e-04
+[Epoch 45/50] Avg Loss: 0.200569, LR: 1.00e-04
+[Epoch 46/50] Avg Loss: 0.201928, LR: 1.00e-04
+[Epoch 47/50] Avg Loss: 0.205537, LR: 1.00e-04
+[Epoch 48/50] Avg Loss: 0.201069, LR: 1.00e-04
+[Epoch 49/50] Avg Loss: 0.202139, LR: 1.00e-04
+[Epoch 50/50] Avg Loss: 0.195543, LR: 1.00e-04
+[Epoch 51/60] Avg Loss: 0.198437, LR: 1.00e-04
+[Epoch 52/60] Avg Loss: 0.199296, LR: 1.00e-04
+[Epoch 53/60] Avg Loss: 0.197660, LR: 1.00e-04
+[Epoch 54/60] Avg Loss: 0.200662, LR: 1.00e-04
+[Epoch 55/60] Avg Loss: 0.194938, LR: 1.00e-04
+[Epoch 56/60] Avg Loss: 0.194061, LR: 1.00e-04
+[Epoch 57/60] Avg Loss: 0.196982, LR: 1.00e-04
+[Epoch 58/60] Avg Loss: 0.196063, LR: 1.00e-04
+[Epoch 59/60] Avg Loss: 0.192185, LR: 1.00e-04
+[Epoch 60/60] Avg Loss: 0.192279, LR: 1.00e-04
+[Epoch 61/70] Avg Loss: 0.188929, LR: 1.00e-04
+[Epoch 62/70] Avg Loss: 0.192395, LR: 1.00e-04
+[Epoch 63/70] Avg Loss: 0.188188, LR: 1.00e-04
+[Epoch 64/70] Avg Loss: 0.188726, LR: 1.00e-04
+[Epoch 65/70] Avg Loss: 0.189019, LR: 1.00e-04
+[Epoch 66/70] Avg Loss: 0.186332, LR: 1.00e-04
+[Epoch 67/70] Avg Loss: 0.187104, LR: 1.00e-04
+[Epoch 68/70] Avg Loss: 0.184466, LR: 1.00e-04
+[Epoch 69/70] Avg Loss: 0.186158, LR: 1.00e-04
+[Epoch 70/70] Avg Loss: 0.183593, LR: 1.00e-04
+[Epoch 71/170] Avg Loss: 0.174750, LR: 5.00e-05
+[Epoch 72/170] Avg Loss: 0.175271, LR: 5.00e-05
+[Epoch 73/170] Avg Loss: 0.170007, LR: 5.00e-05
+[Epoch 74/170] Avg Loss: 0.170307, LR: 5.00e-05
+[Epoch 75/170] Avg Loss: 0.172634, LR: 5.00e-05
+[Epoch 76/170] Avg Loss: 0.169381, LR: 5.00e-05
+[Epoch 77/170] Avg Loss: 0.168798, LR: 5.00e-05
+[Epoch 78/170] Avg Loss: 0.171198, LR: 5.00e-05
+[Epoch 79/170] Avg Loss: 0.169253, LR: 5.00e-05
+[Epoch 80/170] Avg Loss: 0.166384, LR: 5.00e-05
+[Epoch 81/170] Avg Loss: 0.171667, LR: 5.00e-05
+[Epoch 82/170] Avg Loss: 0.169861, LR: 5.00e-05
+[Epoch 83/170] Avg Loss: 0.165855, LR: 5.00e-05
+[Epoch 84/170] Avg Loss: 0.164129, LR: 5.00e-05
+[Epoch 85/170] Avg Loss: 0.167486, LR: 5.00e-05
+[Epoch 86/170] Avg Loss: 0.163872, LR: 5.00e-05
+[Epoch 87/170] Avg Loss: 0.166354, LR: 5.00e-05
+[Epoch 88/170] Avg Loss: 0.165316, LR: 5.00e-05
+[Epoch 89/170] Avg Loss: 0.161229, LR: 5.00e-05
+[Epoch 90/170] Avg Loss: 0.165672, LR: 5.00e-05
+[Epoch 91/170] Avg Loss: 0.166460, LR: 5.00e-05
+[Epoch 92/170] Avg Loss: 0.164880, LR: 5.00e-05
+[Epoch 93/170] Avg Loss: 0.161971, LR: 5.00e-05
+[Epoch 94/170] Avg Loss: 0.165838, LR: 5.00e-05
+[Epoch 95/170] Avg Loss: 0.163286, LR: 5.00e-05
+[Epoch 96/170] Avg Loss: 0.158504, LR: 5.00e-05
+[Epoch 97/170] Avg Loss: 0.160352, LR: 5.00e-05
+[Epoch 98/170] Avg Loss: 0.164109, LR: 5.00e-05
+[Epoch 99/170] Avg Loss: 0.160952, LR: 5.00e-05
+[Epoch 100/170] Avg Loss: 0.162178, LR: 5.00e-05
+[Epoch 101/170] Avg Loss: 0.164312, LR: 5.00e-05
+[Epoch 102/170] Avg Loss: 0.162470, LR: 5.00e-05
+[Epoch 103/170] Avg Loss: 0.163618, LR: 5.00e-05
+[Epoch 104/170] Avg Loss: 0.157763, LR: 5.00e-05
+[Epoch 105/170] Avg Loss: 0.166676, LR: 5.00e-05
+[Epoch 106/170] Avg Loss: 0.158790, LR: 5.00e-05
+[Epoch 107/170] Avg Loss: 0.166698, LR: 5.00e-05
+[Epoch 108/170] Avg Loss: 0.159997, LR: 5.00e-05
+[Epoch 109/170] Avg Loss: 0.163135, LR: 5.00e-05
+[Epoch 110/170] Avg Loss: 0.157495, LR: 5.00e-05
+[Epoch 111/170] Avg Loss: 0.164187, LR: 5.00e-05
+[Epoch 112/170] Avg Loss: 0.165205, LR: 5.00e-05
+[Epoch 113/170] Avg Loss: 0.160102, LR: 5.00e-05
+[Epoch 114/170] Avg Loss: 0.159436, LR: 5.00e-05
+[Epoch 115/170] Avg Loss: 0.158000, LR: 5.00e-05
+[Epoch 116/170] Avg Loss: 0.157950, LR: 5.00e-05
+[Epoch 117/170] Avg Loss: 0.163432, LR: 5.00e-05
+[Epoch 118/170] Avg Loss: 0.160921, LR: 5.00e-05
+[Epoch 119/170] Avg Loss: 0.154569, LR: 5.00e-05
+[Epoch 120/170] Avg Loss: 0.159514, LR: 5.00e-05
+[Epoch 121/170] Avg Loss: 0.156326, LR: 5.00e-05
+[Epoch 122/170] Avg Loss: 0.158129, LR: 5.00e-05
+
+
+#####################################
+
+
+
+[VAE Epoch 1] Avg Loss: 0.095208
+
+[VAE Epoch 2] Avg Loss: 0.077952
+
+[VAE Epoch 3] Avg Loss: 0.072079
+
+[VAE Epoch 4] Avg Loss: 0.067024
+
+[VAE Epoch 5] Avg Loss: 0.062323
+
+[VAE Epoch 6] Avg Loss: 0.057489
+
+[VAE Epoch 7] Avg Loss: 0.054423
+
+[VAE Epoch 8] Avg Loss: 0.051829
+
+[VAE Epoch 9] Avg Loss: 0.050152
+
+[VAE Epoch 10] Avg Loss: 0.048949
+
+[VAE Epoch 11] Avg Loss: 0.047388
+
+[VAE Epoch 12] Avg Loss: 0.046152
+
+[VAE Epoch 13] Avg Loss: 0.044928
+
+[VAE Epoch 14] Avg Loss: 0.043895
+
+[VAE Epoch 15] Avg Loss: 0.042723
+
+[VAE Epoch 16] Avg Loss: 0.042539
+
+[VAE Epoch 17] Avg Loss: 0.041399
+
+[VAE Epoch 18] Avg Loss: 0.040791
+
+[VAE Epoch 19] Avg Loss: 0.039934
+
+[VAE Epoch 20] Avg Loss: 0.039373
+
+
+############################
+Epoch 1: 100%|██████████| 5510/5510 [1:52:37<00:00,  1.23s/it, recon=0.0270, perc=1.8906, total=0.2160]  
+[Epoch 1] Avg loss = 0.674863
+[Checkpoint] Saved to unet_epoch1.pt
+Epoch 2: 100%|██████████| 5510/5510 [1:50:15<00:00,  1.20s/it, recon=0.1153, perc=3.3101, total=0.4463] 
+[Epoch 2] Avg loss = 0.563549
+[Checkpoint] Saved to unet_epoch2.pt
+Epoch 3: 100%|██████████| 5510/5510 [1:50:17<00:00,  1.20s/it, recon=0.4441, perc=7.3557, total=1.1796]  
+[Epoch 3] Avg loss = 0.533464
+[Checkpoint] Saved to unet_epoch3.pt
+Epoch 4: 100%|██████████| 5510/5510 [1:50:14<00:00,  1.20s/it, recon=0.0173, perc=3.1413, total=0.3315]  
+[Epoch 4] Avg loss = 0.520412
+[Checkpoint] Saved to unet_epoch4.pt
+Epoch 5: 100%|██████████| 5510/5510 [1:50:13<00:00,  1.20s/it, recon=0.0200, perc=2.4504, total=0.2651]  
+[Epoch 5] Avg loss = 0.513675
+[Checkpoint] Saved to unet_epoch5.pt
+Epoch 6: 100%|██████████| 5510/5510 [1:50:05<00:00,  1.20s/it, recon=0.0015, perc=7.8128, total=0.7828]  
+[Epoch 6] Avg loss = 0.499895
+[Checkpoint] Saved to unet_epoch6.pt
+

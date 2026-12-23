@@ -16,7 +16,6 @@ UNET_BASE_CHANNELS = 64
 NUM_TIMESTEPS = 1000
 LEARNING_RATE = 1e-4
 EPOCHS = 10
-# SCALE = 0.18215
 LATENT_CHANNELS = 64
 IMG_CHANNELS = 1
 IMG_SIZE = 256
@@ -197,11 +196,6 @@ class Downsample(nn.Module):
         self.op = nn.Conv2d(in_ch, out_ch, 3, stride=2, padding=1)
     def forward(self, x): return self.op(x)
 
-# class Upsample(nn.Module):
-#     def __init__(self, in_ch, out_ch):
-#         super().__init__()
-#         self.op = nn.ConvTranspose2d(in_ch, out_ch, 4, stride=2, padding=1)
-#     def forward(self, x): return self.op(x)
 
 class Upsample(nn.Module):
     def __init__(self, in_ch, out_ch):
@@ -627,8 +621,8 @@ def train_vae(encoder, decoder, data_loader, epochs, lr, save_dir, device):
         total_loss = 0.0
         pbar = tqdm(data_loader, desc=f"VAE Epoch {epoch}/{epochs}")
 
-        for imgs, *_ in pbar:
-            imgs = imgs.to(device)
+        for img_cond, img_target, _ in pbar:
+            imgs = torch.cat([img_cond, img_target], dim=0).to(device)
             optimizer.zero_grad()
             mu, logvar = encoder(imgs)
             logvar = torch.clamp(logvar, -20, 20)
@@ -860,7 +854,7 @@ from torch.utils.data import Dataset, DataLoader
 
 if __name__ == "__main__":
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    SAVE_DIR_VAE = "vae_chkps"
+    SAVE_DIR_VAE = "vae_chkps_2"
     SAVE_DIR = "diffusion_chkps_2"
     # LOAD DATA
     data_loader = load_data() 
